@@ -96,6 +96,10 @@ app.use("/listings/:id/reviews", reviewRouter);
 app.use("/", userRouter);
 app.use("/", pagesRouter);
 
+app.get("/", (req, res) => {
+    res.redirect("/listings");
+});
+
 app.use((req,res,next) => {
     next(new ExpressError(404, "Page not found"));
 });
