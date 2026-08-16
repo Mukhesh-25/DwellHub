@@ -65,6 +65,235 @@ body {
     margin-bottom: 2rem;
 }
 
+/* Listing show page */
+.listing-header {
+    max-width: 1100px;
+    margin: 1rem auto 0;
+    padding: 0 1rem;
+}
+
+.listing-header h3 {
+    font-weight: 600;
+    margin-bottom: 0.25rem;
+}
+
+.listing-subtitle {
+    color: #6a6a6a;
+    font-size: 0.95rem;
+    margin-bottom: 0;
+}
+
+.listing-subtitle .fa-star {
+    color: #fe424d;
+    font-size: 0.85rem;
+}
+
+.listing-gallery {
+    max-width: 1100px;
+    margin: 1rem auto;
+    padding: 0 1rem;
+}
+
+.listing-hero-img {
+    width: 100%;
+    max-height: 420px;
+    object-fit: cover;
+    border-radius: 1rem;
+}
+
+.listing-grid {
+    max-width: 1100px;
+    margin: 0 auto 2rem;
+    padding: 0 1rem;
+    display: grid;
+    grid-template-columns: 1fr 320px;
+    gap: 2.5rem;
+    align-items: start;
+}
+
+.listing-left .btns {
+    display: flex;
+    gap: 0.75rem;
+    margin-bottom: 1.5rem;
+}
+
+.host-info {
+    display: flex;
+    align-items: center;
+    gap: 0.75rem;
+    padding-bottom: 1rem;
+    border-bottom: 1px solid #eceae4;
+    margin-bottom: 1rem;
+}
+
+.host-avatar {
+    width: 44px;
+    height: 44px;
+    border-radius: 50%;
+    background-color: #fde3e4;
+    color: #a32d2d;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-weight: 600;
+    flex-shrink: 0;
+}
+
+.host-name {
+    font-weight: 600;
+    margin-bottom: 0;
+}
+
+.host-sub {
+    color: #6a6a6a;
+    font-size: 0.85rem;
+    margin-bottom: 0;
+}
+
+.listing-description {
+    margin-bottom: 1.5rem;
+}
+
+.listing-section {
+    padding-top: 1.5rem;
+    border-top: 1px solid #eceae4;
+    margin-top: 1.5rem;
+}
+
+.listing-section:first-of-type {
+    border-top: none;
+    padding-top: 0;
+    margin-top: 0;
+}
+
+.reviews-heading {
+    margin-bottom: 1rem;
+}
+
+.reviews-list {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 1rem;
+}
+
+.review-card {
+    flex: 1 1 260px;
+    max-width: 320px;
+    border: 1px solid #eceae4 !important;
+    border-radius: 1rem;
+}
+
+.listing-right {
+    position: sticky;
+    top: 6rem;
+}
+
+.booking-card {
+    border: 1px solid #dddddd;
+    border-radius: 1rem;
+    padding: 1.5rem;
+    box-shadow: 0 6px 16px rgba(0, 0, 0, 0.08);
+}
+
+.booking-price {
+    font-size: 1.4rem;
+    font-weight: 600;
+    margin-bottom: 1rem;
+}
+
+.booking-price-unit {
+    font-size: 0.9rem;
+    font-weight: 400;
+    color: #6a6a6a;
+}
+
+.booking-fields {
+    border: 1px solid #dddddd;
+    border-radius: 0.75rem;
+    overflow: hidden;
+    margin-bottom: 1rem;
+}
+
+.booking-field {
+    padding: 0.6rem 0.85rem;
+    border-bottom: 1px solid #dddddd;
+}
+
+.booking-field:last-child {
+    border-bottom: none;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+
+.booking-checkin,
+.booking-checkout {
+    display: inline-block;
+    width: 50%;
+    box-sizing: border-box;
+}
+
+.booking-checkin {
+    border-right: 1px solid #dddddd;
+}
+
+.booking-field label {
+    display: block;
+    font-size: 0.7rem;
+    letter-spacing: 0.03em;
+    color: #6a6a6a;
+    margin-bottom: 0.15rem;
+}
+
+.booking-field input[type="date"] {
+    border: none;
+    padding: 0;
+    font-size: 0.85rem;
+    width: 100%;
+    background: transparent;
+    color: #222222;
+    opacity: 1;
+}
+
+.booking-guests span {
+    font-size: 0.85rem;
+}
+
+.reserve-btn {
+    width: 100%;
+    background-color: #fe424d !important;
+    color: #fff !important;
+    border: none !important;
+    border-radius: 25px;
+    padding: 0.75rem;
+    font-weight: 600;
+    opacity: 1 !important;
+}
+
+.booking-note {
+    text-align: center;
+    font-size: 0.8rem;
+    color: #6a6a6a;
+    margin: 0.6rem 0 0;
+}
+
+#map {
+    height: 300px;
+    width: 100%;
+    border-radius: 1rem;
+}
+
+@media (max-width: 991px) {
+    .listing-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .listing-right {
+        position: static;
+        margin-top: 1.5rem;
+    }
+}
+
 .card-img-top {
     border-radius: 1rem !important;
     width: 100% !important;
@@ -114,8 +343,6 @@ body {
 }
 
 
-
-#map { height: 400px; width: 80vh; }
 
 .auth-wrapper {
     display: flex;
